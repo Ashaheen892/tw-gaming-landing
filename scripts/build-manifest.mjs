@@ -173,6 +173,19 @@ const components = [
     ],
   },
   {
+    title: "كليبات اللاعبين (ريلز)",
+    icon: "sicon-image",
+    name: "arena-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["من الساحة", "From the arena"], title: ["كليبات من جلسات اللعب", "Clips from play sessions"], text: ["استخدم الأسهم لتقليب الكليبات.", "Use the arrows to flip through clips."],
+      items: [
+        ["https://videos.pexels.com/video-files/7047789/7047789-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7047789/pexels-photo-7047789.jpeg?auto=compress&cs=tinysrgb&w=600", ["ضغطات سريعة", "Fast inputs"], ["زمن ١ مث", "1 ms response"], ["اطلب اليد", "Get the controller"], "#setup"],
+        ["https://videos.pexels.com/video-files/7774567/7774567-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/7774567/pexels-photo-7774567.jpeg?auto=compress&cs=tinysrgb&w=600", ["إضاءة النيون", "Neon glow"], ["نسخة محدودة", "Limited edition"], ["احجز الإصدار", "Reserve the drop"], "#drop"],
+        ["https://videos.pexels.com/video-files/7774953/7774953-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/7774953/pexels-photo-7774953.jpeg?auto=compress&cs=tinysrgb&w=600", ["بطولة الأصدقاء", "Friends' cup"], ["بطارية ٤٠ ساعة", "40 h battery"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/5135766/5135766-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/5135766/pexels-photo-5135766.jpeg?auto=compress&cs=tinysrgb&w=600", ["جلسة الليل", "Late session"], ["أزرار خلفية", "Back buttons"], ["قارن", "Compare"], "#duel"],
+      ] }),
+  },
+  {
     title: "أسئلة الساحة",
     icon: "sicon-help",
     name: "game-faq",
@@ -240,6 +253,13 @@ const components = [
     }),
   },
   {
+    title: "صندوق الغنيمة (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "arena-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["فتحت صندوقاً", "Loot unlocked"], title: ["حصلت على خصم نادر", "You got a rare discount"], text: ["انسخ الكود واستخدمه على أي قطعة في المتجر.", "Copy the code and use it on any gear in the store."], percent: ["١٢٪", "12%"], code: "LEVELUP12", note: ["صالح على الطلبات فوق ٢٥٠ ر.س.", "Valid on orders over SAR 250."], button: ["استخدم الغنيمة", "Use the loot"], image: IMG.pad }),
+  },
+  {
     title: "فوتر الساحة",
     icon: "sicon-store",
     name: "arena-footer",
@@ -256,26 +276,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن العدة", "Hello, I have a question about gear"],
       waBg: "#ff2e88", waInk: "#ffffff", topBg: "#00e0a4", topInk: "#07080f",
     }),
-  },
-  {
-    title: "كليبات اللاعبين (ريلز)",
-    icon: "sicon-image",
-    name: "arena-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["من الساحة", "From the arena"], title: ["كليبات من جلسات اللعب", "Clips from play sessions"], text: ["استخدم الأسهم لتقليب الكليبات.", "Use the arrows to flip through clips."],
-      items: [
-        ["https://videos.pexels.com/video-files/7047789/7047789-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7047789/pexels-photo-7047789.jpeg?auto=compress&cs=tinysrgb&w=600", ["ضغطات سريعة", "Fast inputs"], ["زمن ١ مث", "1 ms response"], ["اطلب اليد", "Get the controller"], "#setup"],
-        ["https://videos.pexels.com/video-files/7774567/7774567-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/7774567/pexels-photo-7774567.jpeg?auto=compress&cs=tinysrgb&w=600", ["إضاءة النيون", "Neon glow"], ["نسخة محدودة", "Limited edition"], ["احجز الإصدار", "Reserve the drop"], "#drop"],
-        ["https://videos.pexels.com/video-files/7774953/7774953-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/7774953/pexels-photo-7774953.jpeg?auto=compress&cs=tinysrgb&w=600", ["بطولة الأصدقاء", "Friends' cup"], ["بطارية ٤٠ ساعة", "40 h battery"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/5135766/5135766-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/5135766/pexels-photo-5135766.jpeg?auto=compress&cs=tinysrgb&w=600", ["جلسة الليل", "Late session"], ["أزرار خلفية", "Back buttons"], ["قارن", "Compare"], "#duel"],
-      ] }),
-  },
-  {
-    title: "صندوق الغنيمة (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "arena-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["فتحت صندوقاً", "Loot unlocked"], title: ["حصلت على خصم نادر", "You got a rare discount"], text: ["انسخ الكود واستخدمه على أي قطعة في المتجر.", "Copy the code and use it on any gear in the store."], percent: ["١٢٪", "12%"], code: "LEVELUP12", note: ["صالح على الطلبات فوق ٢٥٠ ر.س.", "Valid on orders over SAR 250."], button: ["استخدم الغنيمة", "Use the loot"], image: IMG.pad }),
   },
 ];
 
