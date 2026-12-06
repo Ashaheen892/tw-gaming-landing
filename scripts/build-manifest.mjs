@@ -287,7 +287,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-gaming-landing",
-  name: { ar: "مجموعة الألعاب الإلكترونية", en: "Gaming" },
+  name: { ar: "مجموعة الألعاب الإلكترونية", en: "Saji Gaming" },
   description: {
     ar: "صفحتا هبوط لمتاجر إكسسوارات الألعاب. ليفل تعرض المنتج ومنشئ العدة والمقارنة وسباق الاستجابة وتوافق المنصات وعدّاد الإصدار، وتحدي تختصر الطريق إلى الإصدار والمقارنة والآراء.",
     en: "Two landing pages for gaming gear stores. Level shows the product, a setup builder, a head-to-head, a latency race, platform support and a drop timer. Tahaddi goes straight to the drop, the duel and reviews.",
