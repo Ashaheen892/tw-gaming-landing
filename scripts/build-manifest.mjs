@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, sw, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, sw, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(30469973, 1200),
@@ -17,23 +17,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس الساحة",
-    icon: "sicon-store",
-    name: "arena-bar",
-    props: { "min-height": "76px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 112×112 بكسل، مربعة. تُقص بحواف بكسل. تظهر بحجم ٢٨×٢٨ بكسل.",
-      bars: [
-        ["إصدار جديد: يد تحكم لاسلكية بزمن ١ مث", "New drop: a 1 ms wireless controller", "image", "", IMG.thumb, "right"],
-        ["ضمان سنتين على كل القطع", "Two-year warranty on all gear", "icon", "sicon-shield-check", "", "still"],
-        ["شحن مجاني فوق ٤٠٠ ر.س", "Free shipping over SAR 400", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["ليفل", "LEVEL"], mark: ["متصل · عدة اللاعبين", "online · gear for players"],
-      links: [[["عدّتك", "Setup"], "#setup"], [["المقارنة", "Duel"], "#duel"], [["المنصات", "Platforms"], "#platforms"], [["الإصدار", "Drop"], "#drop"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط بلاكا للعناوين وكوفام للنص.",
-    }),
-  },
   {
     title: "واجهة الساحة",
     icon: "sicon-image",
@@ -180,8 +163,8 @@ const components = [
     fields: reelsFields({ kicker: ["من الساحة", "From the arena"], title: ["كليبات من جلسات اللعب", "Clips from play sessions"], text: ["استخدم الأسهم لتقليب الكليبات.", "Use the arrows to flip through clips."],
       items: [
         ["https://videos.pexels.com/video-files/7047789/7047789-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7047789/pexels-photo-7047789.jpeg?auto=compress&cs=tinysrgb&w=600", ["ضغطات سريعة", "Fast inputs"], ["زمن ١ مث", "1 ms response"], ["اطلب اليد", "Get the controller"], "#setup"],
-        ["https://videos.pexels.com/video-files/7774567/7774567-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/7774567/pexels-photo-7774567.jpeg?auto=compress&cs=tinysrgb&w=600", ["إضاءة النيون", "Neon glow"], ["نسخة محدودة", "Limited edition"], ["احجز الإصدار", "Reserve the drop"], "#drop"],
-        ["https://videos.pexels.com/video-files/7774953/7774953-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/7774953/pexels-photo-7774953.jpeg?auto=compress&cs=tinysrgb&w=600", ["بطولة الأصدقاء", "Friends' cup"], ["بطارية ٤٠ ساعة", "40 h battery"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/7774567/7774567-sd_360_640_30fps.mp4", "https://images.pexels.com/photos/30469973/pexels-photo-30469973.jpeg?auto=compress&cs=tinysrgb&w=1200", ["إضاءة النيون", "Neon glow"], ["نسخة محدودة", "Limited edition"], ["احجز الإصدار", "Reserve the drop"], "#drop"],
+        ["https://videos.pexels.com/video-files/7774953/7774953-sd_360_640_30fps.mp4", "https://images.pexels.com/photos/18966481/pexels-photo-18966481.jpeg?auto=compress&cs=tinysrgb&w=700", ["بطولة الأصدقاء", "Friends' cup"], ["بطارية ٤٠ ساعة", "40 h battery"], ["", ""], ""],
         ["https://videos.pexels.com/video-files/5135766/5135766-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/5135766/pexels-photo-5135766.jpeg?auto=compress&cs=tinysrgb&w=600", ["جلسة الليل", "Late session"], ["أزرار خلفية", "Back buttons"], ["قارن", "Compare"], "#duel"],
       ] }),
   },
@@ -259,30 +242,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["فتحت صندوقاً", "Loot unlocked"], title: ["حصلت على خصم نادر", "You got a rare discount"], text: ["انسخ الكود واستخدمه على أي قطعة في المتجر.", "Copy the code and use it on any gear in the store."], percent: ["١٢٪", "12%"], code: "LEVELUP12", note: ["صالح على الطلبات فوق ٢٥٠ ر.س.", "Valid on orders over SAR 250."], button: ["استخدم الغنيمة", "Use the loot"], image: IMG.pad }),
   },
-  {
-    title: "فوتر الساحة",
-    icon: "sicon-store",
-    name: "arena-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["شحن مجاني فوق ٤٠٠ ر.س — ضمان سنتين", "Free shipping over SAR 400 — two-year warranty"],
-      brand: ["ليفل", "LEVEL"], mark: ["عدة اللاعبين", "gear for players"],
-      about: ["متجر سعودي لإكسسوارات الألعاب، نختبر كل قطعة مع لاعبين قبل بيعها.", "A Saudi gaming accessories store. Every piece is tested with players first."],
-      payBg: "#e8ecff", payInk: "#07080f", payAccent: "#00e0a4",
-      col1Title: ["shop", "shop"],
-      col1: [[["العدة", "Setup"], "#setup"], [["المقارنة", "Duel"], "#duel"], [["الإصدار", "Drop"], "#drop"]],
-      col2: [[["المنصات", "Platforms"], "#platforms"], [["الأسئلة", "FAQ"], "#faq"], [["الدعم", "Support"], "#contact"]],
-      copyright: ["© ٢٠٢٦ ليفل. جميع الحقوق محفوظة.", "© 2026 LEVEL. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن العدة", "Hello, I have a question about gear"],
-      waBg: "#ff2e88", waInk: "#ffffff", topBg: "#00e0a4", topInk: "#07080f",
-    }),
-  },
 ];
 
-const tail = ["game-stats", "gear-brands", "gaming-partners", "gamer-help", "arena-offer", "arena-footer"];
+const tail = ["game-stats", "gear-brands", "gaming-partners", "gamer-help", "arena-offer"];
 const templates = [
-  { name: "level", is_default: true, primary_color: "#00b386", order: ["arena-bar", "arena-hero", "setup-builder", "spec-duel", "latency-race", "platform-check", "drop-timer", "player-board", "arena-reels", "game-faq", ...tail] },
-  { name: "tahaddi", is_default: false, primary_color: "#ff2e88", order: ["arena-bar", "arena-hero", "drop-timer", "spec-duel", "player-board", "arena-reels", "game-faq", ...tail] },
+  { name: "level", is_default: true, primary_color: "#00b386", order: ["arena-hero", "setup-builder", "spec-duel", "latency-race", "platform-check", "drop-timer", "player-board", "arena-reels", "game-faq", ...tail] },
+  { name: "tahaddi", is_default: false, primary_color: "#ff2e88", order: ["arena-hero", "drop-timer", "spec-duel", "player-board", "arena-reels", "game-faq", ...tail] },
 ];
 
 writeBundle({
